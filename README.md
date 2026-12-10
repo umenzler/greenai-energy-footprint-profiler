@@ -1,16 +1,13 @@
 # Green AI Tools – measuring the energy use and CO₂ footprint of AI
 
-**In one sentence:** this repository shows, step by step and with free open-source tools, how to find out
-*how much electricity an AI application uses and how much CO₂ this causes* – so that AI can be made more efficient.
+This repository shows, step by step and with free open-source tools, how to find out *how much electricity an AI application uses and how much CO₂ this causes*.
 
 ## Why does this exist?
 
-Running AI models, for example a chatbot, requires powerful computer chips (GPUs) in data centres.
-They use a lot of electricity, but for most AI services nobody can easily say *how much* energy a single answer
-or a single task really costs. Without such numbers, energy-efficient and low-emission AI cannot be compared, improved or regulated.
+Running AI models, for example a chatbot, requires powerful computer chips (GPUs) in data centres. They typically use a lot of electricity, but for most AI services it can not easily be said *how much* energy a single answer or a single task really conumed. Without such numbers, energy-efficient and low-emission AI cannot be compared, improved or regulated efficiently.
 
 This repository provides a **ready-to-use, reproducible measurement set-up** and a way to **display the results**.
-It is meant to make the measurement itself easy to try, to understand and to repeat.
+It is meant to make the measurements accessible.
 
 ## Background
 
@@ -264,4 +261,4 @@ Inside the dashboard, csv-files can be selected. Results are presented as tables
 ## License
 
 This software is licensed under the European Union Public Licence
-Version 1.2 (EUPL-1.2). See LICENSES/EUPL-1.2.txt.
+Version 1.2 (EUPL-1.2). See LICENSE.txt.
