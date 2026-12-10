@@ -1,0 +1,14 @@
+results
+logs
+dataset
+apptainer
+venv
+.ollama
+.nv
+.cupy
+.cache
+.vscode
+.bash_history
+.streamlit
+
+__pycache__

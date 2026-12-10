@@ -1,0 +1,11 @@
+codecarbon==3.2.3
+zeus==0.15.0
+streamlit==1.55.0
+ollama==0.6.1
+cupy-cuda12x==14.1.1
+pandas==2.3.3
+requests==2.34.2
+geocoder==1.38.1
+babel==2.18.0
+datasets==5.0.0
+matplotlib==3.10.9
